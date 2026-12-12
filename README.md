@@ -12,8 +12,8 @@
               #++===++----=+                    ⚙️ 𝗟𝗮𝗻𝗴𝘂𝗮𝗴𝗲.𝗔𝗽𝗽: Java, Python, Scala, Ruby, Kotlin, Swift
               *=++========-*                    🌍 𝗟𝗮𝗻𝗴𝘂𝗮𝗴𝗲.𝗥𝗟: English, German   
           %%#%#*=+++***+=--+#                   🎨 𝗣𝗿𝗼𝗳𝗶𝗰𝗶𝗲𝗻𝗰𝗶𝗲𝘀: Photoshop, Premiere Pro, Marketing, Team Management
-      ####%%%%#:=+=++++==-.####**               🤖 𝗛𝗼𝗯𝗯𝗶𝗲𝘀.𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲: Automating Tasks, Modding/Homebrewing Old Electronics 
-  =###%%%%%%%%%-:+++*++=-.*########*            🔌 𝗛𝗼𝗯𝗯𝗶𝗲𝘀.𝗛𝗮𝗿𝗱𝘄𝗮𝗿𝗲: Building Keyboards, Repairing Consoles/Electronics
+      ####%%%%#:=+=++++==-.####**               🤖 𝗛𝗼𝗯𝗯𝗶𝗲𝘀.𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲: Automating Tasks, Homebrewing Old Electronics 
+  =###%%%%%%%%%-:+++*++=-.*########*            🔌 𝗛𝗼𝗯𝗯𝗶𝗲𝘀.𝗛𝗮𝗿𝗱𝘄𝗮𝗿𝗲: Building Keyboards, Repairing Electronics
 %%%%%%%%%%%%%%%=::++++=::=######%%###**            
 %%%%%%%%%%%%%%#:.==-:::-#%%%%%%%%######*#*      — — — — — — — — — — — — — — — — — — —
 %%%%%%%%%%%%%%%+**=--+-:#%%%%%%%%%%#####%%#     ✉️ 𝗘𝗺𝗮𝗶𝗹: colin@betterbedwars.com
